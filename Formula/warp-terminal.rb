@@ -3,7 +3,7 @@
 class WarpTerminal < Formula
   desc "Rust-based terminal with AI, built for teams"
   homepage "https://www.warp.dev/"
-  version "0.2026.11.18.08.17.stable_06"
+  version "0.2026.12.02.08.21.stable_02"
   # Proprietary; no SPDX identifier.
   license :cannot_represent
 
@@ -21,11 +21,11 @@ class WarpTerminal < Formula
   on_linux do
     on_intel do
       url "https://releases.warp.dev/stable/v#{version}/Warp-x86_64.AppImage" # x86_64_url
-      sha256 "a2023e8277a44b71533e845c02d75181c78e0c566f4f403b8c2a9ba665fb919b" # x86_64_sha256
+      sha256 "0c0b172c2016661e23e36d5b42574d396c75aad482e4252dda1e88783ed8587b" # x86_64_sha256
     end
     on_arm do
       url "https://releases.warp.dev/stable/v#{version}/Warp-aarch64.AppImage" # arm64_url
-      sha256 "30bd5dae8873fc723c2dfa65f30549ab4fabcb1669413d4f3575670c73cb436c" # arm64_sha256
+      sha256 "f452f0fc412df0bbcd75340c7e0fe7bc33284d3dda694238a113476e9a6fc749" # arm64_sha256
     end
   end
 
